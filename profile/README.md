@@ -5,11 +5,11 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/PW-SYSTEM/.github/main/profile/assets/enterprise_banner.svg" alt="PW-SYSTEM - Enterprise Critical Systems &amp; Infrastructure" width="100%" />
   <br/><br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Mission-Critical+Operations+%E2%80%A2+Field+Service+Automation;Biometric+Forensics+%E2%80%A2+Tamper-Evident+Audit+Ledgers;Zero-Trust+Perimeter+Security+%E2%80%A2+High-Availability+SLA" alt="Typing Subtitle" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Field+Operations+%E2%80%A2+Field+Service+Automation;Audit+Ledgers+%E2%80%A2+Security-First+Design;Offline-First+Systems+%E2%80%A2+Field+Automation" alt="Typing Subtitle" />
   <br/><br/>
   <p>
     <img src="https://img.shields.io/badge/Domain-B2B%20Enterprise%20Operations-blue" alt="Domain">
-    <img src="https://img.shields.io/badge/Security-Zero--Trust%20%7C%20Galvanic%20Decoupling-brightgreen" alt="Security">
+    <img src="https://img.shields.io/badge/Security-Security--first%20%7C%20Isolation%20by%20design-brightgreen" alt="Security">
     <img src="https://img.shields.io/badge/Architecture-Event--Driven%20%2F%20Offline--First-orange" alt="Architecture">
     <img src="https://img.shields.io/badge/Compliance-LGPD--aware%20%7C%20Security--first-blueviolet" alt="Compliance">
   </p>
@@ -19,9 +19,9 @@
 
 ### 🏢 About PW-SYSTEM
 
-PW-SYSTEM acts as the technical engineering and governance umbrella for mission-critical enterprise systems, field service automation, and defensive operations infrastructures. 
+PW-SYSTEM acts as the technical engineering and governance umbrella for enterprise systems, field service automation, and defensive operations infrastructures. 
 
-Our solutions are deployed across public concessions, telecom networks, and large-scale industrial operations where system failures, security leaks, or operational downtime are unacceptable.
+Our solutions are built for field service automation and industrial operations, with a focus on reliability and security.
 
 ---
 
@@ -93,9 +93,9 @@ For architectural designs, public system specifications, and interactive live cl
 
 ### 🏢 Sobre a PW-SYSTEM
 
-A PW-SYSTEM atua como a organização técnica de engenharia e governança para sistemas corporativos de missão crítica, automação de operações de campo e infraestruturas defensivas.
+A PW-SYSTEM atua como a organização técnica de engenharia e governança para sistemas corporativos, automação de operações de campo e infraestruturas defensivas.
 
-Nossas soluções atendem concessionárias de serviços públicos, redes de telecomunicações e operações industriais de larga escala, onde falhas de sistema, vazamento de informações ou interrupções operacionais são inaceitáveis.
+Nossas soluções são construídas para automação de operações de campo e operações industriais, com foco em confiabilidade e segurança.
 
 ### 🛡️ Ecossistema de Sistemas Corporativos
 
@@ -120,7 +120,7 @@ Nossas soluções atendem concessionárias de serviços públicos, redes de tele
 
 ### 🔒 Enterprise Governance & Confidentiality Notice
 
-*Proprietary algorithms, production source code, commercial deployment manifests, and client integration environments are private commercial assets managed under strict Non-Disclosure Agreements (NDA) and LGPD/SOC 2 compliance frameworks.*
+*Proprietary algorithms, production source code, commercial deployment manifests, and client integration environments are private commercial assets managed under strict Non-Disclosure Agreements (NDA) and LGPD-aware practices.*
 
 <div align="center">
   <sub>© 2026 PW-SYSTEM. All rights reserved.</sub>
