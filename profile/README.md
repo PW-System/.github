@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/Domain-B2B%20Enterprise%20Operations-blue" alt="Domain">
     <img src="https://img.shields.io/badge/Security-Zero--Trust%20%7C%20Galvanic%20Decoupling-brightgreen" alt="Security">
     <img src="https://img.shields.io/badge/Architecture-Event--Driven%20%2F%20Offline--First-orange" alt="Architecture">
-    <img src="https://img.shields.io/badge/Compliance-LGPD%20%2F%20SOC--2%20Ready-blueviolet" alt="Compliance">
+    <img src="https://img.shields.io/badge/Compliance-LGPD--aware%20%7C%20Security--first-blueviolet" alt="Compliance">
   </p>
 </div>
 
@@ -32,7 +32,7 @@ Our solutions are deployed across public concessions, telecom networks, and larg
 * **PW Certify Enterprise:** Multi-platform mobile inspection client (Capacitor/Tauri) with cryptographic hardware fingerprinting, GPS polygon locking, and automated forensic PDF report generation.
 * **Bastion Audit Enterprise:** Autonomous security compliance agent, asset inventory scanner, and tamper-evident SHA-256 chained audit ledger for sensitive network perimeters.
 * **Resolve-IT:** Operational field ticketing bridge with bidirectional enterprise ITSM API synchronization (HaloITSM standard).
-* **PW ReguaMax:** Telecom and network hardware reconnaissance engine for rack telemetry, power infrastructure auditing, and physical asset mapping.
+* **PW ReguaMax:** Barbershop scheduling and organizer — online bookings in seconds, barber agenda, client history and repeat-last-cut, with multi-tenant isolation.
 
 ---
 
@@ -104,7 +104,7 @@ Nossas soluções atendem concessionárias de serviços públicos, redes de tele
 * **PW Certify Enterprise:** Cliente móvel multiplataforma de inspeção técnica (Capacitor/Tauri) com impressão digital criptográfica de hardware, bloqueio por polígono GPS e emissão automatizada de laudos periciais em PDF.
 * **Bastion Audit Enterprise:** Agente autônomo de conformidade de segurança, inventário de ativos em tempo real e trilha imutável de auditoria com encadeamento criptográfico SHA-256 para perímetros de rede sensíveis.
 * **Resolve-IT:** Ponte operacional de atendimento e resolução de chamados de campo com sincronização bidirecional com APIs ITSM corporativas (padrão HaloITSM).
-* **PW ReguaMax:** Motor de reconhecimento de hardware de telecomunicações e rede para telemetria de racks, auditoria de réguas de energia e mapeamento de ativos físicos.
+* **PW ReguaMax:** Agendador e organizador de barbearias — reserva online em segundos, agenda do barbeiro, histórico do cliente e repetir o último corte, com isolamento multi-tenant.
 
 ### 🔍 Especificações Públicas & Demonstrações ao Vivo
 
