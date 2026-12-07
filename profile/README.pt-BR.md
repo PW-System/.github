@@ -33,6 +33,7 @@ Nossas soluções atendem concessionárias de serviços públicos, redes de tele
 * **Bastion Audit Enterprise:** Agente autônomo de conformidade de segurança, inventário de ativos em tempo real e trilha imutável de auditoria com encadeamento criptográfico SHA-256 para perímetros de rede sensíveis.
 * **Resolve-IT:** Ponte operacional de atendimento e resolução de chamados de campo com sincronização bidirecional com APIs ITSM corporativas (padrão HaloITSM).
 * **PW ReguaMax:** Motor de reconhecimento de hardware de telecomunicações e rede para telemetria de racks, auditoria de réguas de energia e mapeamento de ativos físicos.
+* **PW BelezaMax:** Plataforma multi-tenant para salões de beleza, clínicas de estética e studios de manicure — agendamento multi-serviços, pacotes/créditos, comissões, lembrete de retorno e trilhas Zero Trust ([🌐 App ao Vivo](https://belezamax.onrender.com)).
 
 ---
 
@@ -81,6 +82,7 @@ Para projetos de arquitetura, especificações abertas e ambientes interativos p
 
 * 📡 **[Vitrine Arquitetural PW OpsDesk](https://github.com/welzim19-star/pw-opsdesk-showcase)** — Despacho orientado a eventos e simulador Certify ([🌐 Demo ao Vivo](https://pw-opsdesk-showcase.onrender.com)).
 * 🏢 **[Vitrine PW Gestão Predial](https://github.com/welzim19-star/pw-gestao-predial-showcase)** — Manutenção predial multiunidade, estoque por cotas, custódia de ferramental e PDFs ([🌐 Demo ao Vivo](https://pw-gestao-predial.onrender.com)).
+* 💅 **[PW BelezaMax](https://belezamax.onrender.com)** — Gestão e agendamento multi-tenant para salões e estética, pacotes, comissões e portais isolados ([🌐 App ao Vivo](https://belezamax.onrender.com) · [🔑 Login Cliente](https://belezamax.onrender.com/login)).
 * 🛡️ **[Motor Bastion-Core](https://github.com/welzim19-star/bastion-core)** — Daemon assíncrono de auditoria de rede e ledger SHA-256 ([🌐 Console ao Vivo](https://bastion-core-dashboard.onrender.com)).
 * 🔐 **[Archon-V Security Gateway](https://github.com/welzim19-star/archon-v)** — Gateway DevSecOps pré-commit anti-vazamento ([🌐 Playground ao Vivo](https://archon-v-playground.onrender.com)).
 * ⚡ **[Perfil de Engenharia de Software (@welzim19-star)](https://github.com/welzim19-star)** — Portfólio técnico e implementações de baixo nível.
