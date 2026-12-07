@@ -33,7 +33,7 @@ Our solutions are built for field service automation and industrial operations, 
 * **Bastion Audit Enterprise:** Autonomous security compliance agent, asset inventory scanner, and tamper-evident SHA-256 chained audit ledger for sensitive network perimeters.
 * **Resolve-IT:** Operational field ticketing bridge with bidirectional enterprise ITSM API synchronization (HaloITSM standard).
 * **PW ReguaMax:** Barbershop scheduling and organizer — online bookings in seconds, barber agenda, client history and repeat-last-cut, with multi-tenant isolation.
-* **PW BelezaMax:** Multi-tenant beauty salon, aesthetics clinic, and manicure studio platform — multi-service booking, packages & credits, professional commissions, return reminders, and Zero Trust audit trails ([🌐 Live App](https://belezamax.onrender.com)).
+* **PW Beuti:** Multi-tenant beauty salon, aesthetics clinic, and manicure studio platform — multi-service booking, packages & credits, professional commissions, return reminders, and Zero Trust audit trails ([🌐 Live App](https://belezamax.onrender.com)).
 
 ---
 
@@ -82,7 +82,7 @@ For architectural designs, public system specifications, and interactive live cl
 
 * 📡 **[PW OpsDesk Architecture Showcase](https://github.com/welzim19-star/pw-opsdesk-showcase)** — Event-driven dispatch, RBAC, and live Certify Bridge simulator ([🌐 Live Demo](https://pw-opsdesk-showcase.onrender.com)).
 * 🏢 **[PW Gestão Predial Showcase](https://github.com/welzim19-star/pw-gestao-predial-showcase)** — Multi-unit facilities maintenance, field inventory quotas, tool custody, and PDF reporting ([🌐 Live Demo](https://pw-gestao-predial.onrender.com)).
-* 💅 **[PW BelezaMax](https://belezamax.onrender.com)** — Multi-tenant beauty salon & aesthetics scheduling, packages, commissions, and isolated Master/Professional/Client portals ([🌐 Live App](https://belezamax.onrender.com) · [🔑 Client Login](https://belezamax.onrender.com/login)).
+* 💅 **[PW Beuti](https://belezamax.onrender.com)** — Multi-tenant beauty salon & aesthetics scheduling, packages, commissions, and isolated Master/Professional/Client portals ([🌐 Live App](https://belezamax.onrender.com) · [🔑 Client Login](https://belezamax.onrender.com/login)).
 * 🛡️ **[Bastion-Core Engine](https://github.com/welzim19-star/bastion-core)** — Asynchronous network audit daemon and SHA-256 cryptographic ledger ([🌐 Live Console](https://bastion-core-dashboard.onrender.com)).
 * 🔐 **[Archon-V Security Gateway](https://github.com/welzim19-star/archon-v)** — Pre-commit secret/PII interceptor and ABAC gateway ([🌐 Live Playground](https://archon-v-playground.onrender.com)).
 * ⚡ **[Systems Engineer Profile (@welzim19-star)](https://github.com/welzim19-star)** — Technical portfolio and low-level engineering implementations.
@@ -107,13 +107,13 @@ Nossas soluções são construídas para automação de operações de campo e o
 * **Bastion Audit Enterprise:** Agente autônomo de conformidade de segurança, inventário de ativos em tempo real e trilha imutável de auditoria com encadeamento criptográfico SHA-256 para perímetros de rede sensíveis.
 * **Resolve-IT:** Ponte operacional de atendimento e resolução de chamados de campo com sincronização bidirecional com APIs ITSM corporativas (padrão HaloITSM).
 * **PW ReguaMax:** Agendador e organizador de barbearias — reserva online em segundos, agenda do barbeiro, histórico do cliente e repetir o último corte, com isolamento multi-tenant.
-* **PW BelezaMax:** Plataforma multi-tenant para salões de beleza, clínicas de estética e studios de manicure — agendamento multi-serviços, pacotes/créditos, comissões, lembrete de retorno e trilhas Zero Trust ([🌐 App ao Vivo](https://belezamax.onrender.com)).
+* **PW Beuti:** Plataforma multi-tenant para salões de beleza, clínicas de estética e studios de manicure — agendamento multi-serviços, pacotes/créditos, comissões, lembrete de retorno e trilhas Zero Trust ([🌐 App ao Vivo](https://belezamax.onrender.com)).
 
 ### 🔍 Especificações Públicas & Demonstrações ao Vivo
 
 * 📡 **[Vitrine Arquitetural PW OpsDesk](https://github.com/welzim19-star/pw-opsdesk-showcase)** — Despacho orientado a eventos e simulador Certify ([🌐 Demo ao Vivo](https://pw-opsdesk-showcase.onrender.com)).
 * 🏢 **[Vitrine PW Gestão Predial](https://github.com/welzim19-star/pw-gestao-predial-showcase)** — Manutenção predial multiunidade, estoque com cotas, custódia de ferramental e PDFs ([🌐 Demo ao Vivo](https://pw-gestao-predial.onrender.com)).
-* 💅 **[PW BelezaMax](https://belezamax.onrender.com)** — Gestão e agendamento multi-tenant para salões e estética, pacotes, comissões e portais isolados ([🌐 App ao Vivo](https://belezamax.onrender.com) · [🔑 Login Cliente](https://belezamax.onrender.com/login)).
+* 💅 **[PW Beuti](https://belezamax.onrender.com)** — Gestão e agendamento multi-tenant para salões e estética, pacotes, comissões e portais isolados ([🌐 App ao Vivo](https://belezamax.onrender.com) · [🔑 Login Cliente](https://belezamax.onrender.com/login)).
 * 🛡️ **[Motor Bastion-Core](https://github.com/welzim19-star/bastion-core)** — Daemon assíncrono de auditoria de rede e ledger SHA-256 ([🌐 Console ao Vivo](https://bastion-core-dashboard.onrender.com)).
 * 🔐 **[Archon-V Security Gateway](https://github.com/welzim19-star/archon-v)** — Gateway DevSecOps pré-commit anti-vazamento ([🌐 Playground ao Vivo](https://archon-v-playground.onrender.com)).
 * ⚡ **[Perfil de Engenharia de Software (@welzim19-star)](https://github.com/welzim19-star)** — Portfólio técnico e implementações de baixo nível.
